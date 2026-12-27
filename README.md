@@ -1,4 +1,5 @@
-*DAIX-MD3E-Qt-5.14 has became Daix*
+_DAIX-MD3E-Qt-5.14 has became **Daix**_
+----------------------------------------------------------------
 _An ironical answer to `hypengw/QmlMaterial` (no offense)_
 
 # Daix MD3E
